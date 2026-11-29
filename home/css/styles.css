@@ -687,6 +687,37 @@ progress {
 .col {
   flex: 1 0 0%;
 }
+.container1 {
+    display: grid;
+    gap: 10px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.row1 {
+    padding: 15px;
+    background-color: #cde0ff;
+    border: 1px solid #95b9fa;
+    font-family: Arial, sans-serif;
+}
+.row2 {
+    padding: 15px;
+    background-color: #8bffcb;
+    border: 1px solid #95b9fa;
+    font-family: Arial, sans-serif;
+}
+.row3 {
+    padding: 15px;
+    background-color: #ffc8f8;
+    border: 1px solid #95b9fa;
+    font-family: Arial, sans-serif;
+}
+.row4 {
+    padding: 15px;
+    background-color: #ffffc3;
+    border: 1px solid #95b9fa;
+    font-family: Arial, sans-serif;
+}
 
 .row-cols-auto > * {
   flex: 0 0 auto;
